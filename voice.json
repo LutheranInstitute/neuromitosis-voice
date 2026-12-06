@@ -1,0 +1,28 @@
+{
+  "id": "neuromitosis",
+  "symbol": "🗣️",
+  "unicode": [
+    "U+1F5E3",
+    "U+FE0F"
+  ],
+  "engine": "Tiny Voca LATAM Rust/WASM",
+  "type": "synthetic-preset",
+  "baseVoice": "M2",
+  "accent": "es-419",
+  "pitchShift": 0.05,
+  "speed": 0.82,
+  "phrasePauseMs": 500,
+  "liveStreams": false,
+  "tracks": [
+    {
+      "path": "assets/station-id.mp3",
+      "sha256": "6ae257ec97de501d1ec0e86ba39ed22bbcfba85eb027bcecca2c1d5e058d47fb",
+      "seconds": 8.21
+    },
+    {
+      "path": "assets/viewport-demo.mp3",
+      "sha256": "f34308d19515e72715839330fedf928545998d8c1be7fb284bfea1df67fdf65b",
+      "seconds": 36.41
+    }
+  ]
+}

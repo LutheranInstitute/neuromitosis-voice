@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#152214">
+<title>🗣️</title>
+<style>
+*{box-sizing:border-box}html{background:#10180f;color:#1a321b;font:16px/1.55 system-ui,sans-serif}body{margin:0;min-height:100vh}main{max-width:640px;margin:auto;padding:clamp(18px,5vw,40px)}header{color:#d8ebbb;margin-bottom:20px}h1{font-size:clamp(54px,13vw,100px);margin:0;line-height:1.1}h2{font-size:clamp(26px,7vw,40px);line-height:1.15;margin:4px 0 10px}h3{margin:0 0 8px}.lead{max-width:32rem;margin:0}.osc{font:700 12px ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#a8c57b;margin-bottom:12px}.panel{background:linear-gradient(130deg,#c7e397,#a8c57b);border:1px solid #68894e;border-radius:14px;box-shadow:inset 0 0 0 2px #a5c179;padding:clamp(12px,4vw,22px);margin:12px 0}audio{width:100%;display:block;margin:12px 0}summary{font-weight:650;cursor:pointer}a{color:inherit;text-underline-offset:3px}footer{color:#c2d8a6;font-size:14px;margin-top:22px}code{font-size:.92em}a:focus-visible,summary:focus-visible{outline:3px solid #604506;outline-offset:3px}small{display:block}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="osc">📟 Æ Studio · PLÆYR · Voz de casa</div>
+ <h1 aria-label="Voz">🗣️</h1>
+ <h2>Neuromitosis</h2>
+ <p class="lead">La voz para Unicode. El símbolo da la orden. La voz confirma el resultado.</p>
+</header>
+<section class="panel">
+ <h3>01 · Identificación de estación</h3>
+ <audio controls preload="none" aria-label="Escuchar identificación de estación" src="assets/station-id.mp3"><a href="assets/station-id.mp3">Abrir audio</a></audio>
+ <p>«Estás escuchando Neuromitosis. Muchos agentes. Una sola persona decide.»</p>
+</section>
+<section class="panel">
+ <h3>02 · El visor 📟</h3>
+ <audio controls preload="none" aria-label="Escuchar demostración del visor" src="assets/viewport-demo.mp3"><a href="assets/viewport-demo.mp3">Abrir audio</a></audio>
+ <small>Demo narrada · sin señales en vivo</small>
+ <details>
+  <summary>Leer la locución</summary>
+  <p>Esto es Neuromitosis, la voz de casa de PLÆYR.</p>
+  <p>Imagina: tienes a la NASA en pantalla y estás escuchando la radio pública de Texas. Cambias a la radio pública de Minnesota y la imagen sigue ahí.</p>
+  <p>¿Hoy toca PBS, deportes locales o un recorrido por un repositorio? Cambia la imagen sin perder la radio. También puedes recorrer un sitio web o seguir sus novedades.</p>
+  <p>Un solo visor. Tú eliges qué se ve y qué se escucha.</p>
+ </details>
+</section>
+<footer><p>Audio sintético generado con <a href="https://github.com/LutheranInstitute/tiny-voca-latam">Tiny Voca LATAM</a>. No es una clonación ni una grabación de una persona.</p><a href="voice.json">Manifiesto de voz</a></footer>
+</main>
+<script>
+const players=Array.from(document.querySelectorAll("audio"));
+players.forEach(player=>player.addEventListener("play",()=>players.forEach(other=>{if(other!==player)other.pause()})));
+</script>
+</body>
+</html>
